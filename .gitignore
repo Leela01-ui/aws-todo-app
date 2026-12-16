@@ -1,0 +1,35 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Mac files
+.DS_Store
+
+# Logs
+*.log
+
+# Node dependencies
+node_modules/
+
+
+# Editor backup files
+*.save
+*.swp
+*.bak
+
+# AWS private keys
+*.pem
+*.key
+
+# Build files
+dist/
